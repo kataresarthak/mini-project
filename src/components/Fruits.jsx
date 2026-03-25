@@ -12,7 +12,14 @@ function Fruits({ data, onDelete }) {
 
       {data.length === 0 ? (
         <section className="empty-state">
-          No destinations matched your search.
+          <p className="empty-title">No destinations left.</p>
+          <button
+            type="button"
+            className="refresh-btn"
+            onClick={() => window.location.reload()}
+          >
+            Refresh Page
+          </button>
         </section>
       ) : (
         <section className="cards-grid">

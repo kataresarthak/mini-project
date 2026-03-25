@@ -192,6 +192,27 @@
   text-align: center;
 }
 
+.empty-title {
+  margin: 0;
+  font-weight: 700;
+}
+
+.refresh-btn {
+  margin-top: 0.8rem;
+  border: 0;
+  border-radius: 10px;
+  padding: 0.58rem 0.95rem;
+  font-weight: 700;
+  color: #fff;
+  background: #118ab2;
+  transition: background 0.2s ease;
+}
+
+.refresh-btn:hover,
+.refresh-btn:focus {
+  background: #0c6f90;
+}
+
 @keyframes cardRise {
   to {
     transform: translateY(0);
